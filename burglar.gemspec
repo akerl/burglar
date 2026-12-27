@@ -4,7 +4,7 @@ require 'burglar/version'
 
 Gem::Specification.new do |s|
   s.name        = 'burglar'
-  s.version     = Burglar::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', Burglar::VERSION).delete_prefix('v')
   s.required_ruby_version = '>= 3.0'
 
   s.summary     = 'Tool for parsing data from bank websites'
